@@ -71,7 +71,7 @@ jupyterlab_widgets==3.0.15
 kiwisolver==1.4.8
 libpysal==4.13.0
 line_profiler==4.2.0
-Markdown==3.8
+Markdown==3.8.1
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
 matplotlib==3.10.3
