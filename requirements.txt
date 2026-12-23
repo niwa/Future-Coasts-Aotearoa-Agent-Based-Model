@@ -124,7 +124,7 @@ rasterio==1.4.3
 rasterstats==0.20.0
 reacton==1.9.1
 referencing==0.36.2
-requests==2.32.3
+requests==2.33.0
 rfc3339-validator==0.1.4
 rfc3986-validator==0.1.1
 rich==14.0.0
