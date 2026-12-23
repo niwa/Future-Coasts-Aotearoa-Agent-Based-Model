@@ -90,7 +90,7 @@ nbconvert==7.16.6
 nbformat==5.10.4
 nest-asyncio==1.6.0
 networkx==3.4.2
-notebook==7.4.3
+notebook==7.6.3
 notebook_shim==0.2.4
 numpy @ file:///Users/runner/miniforge3/conda-bld/numpy_1747544627391/work/dist/numpy-2.2.6-cp313-cp313-macosx_10_13_x86_64.whl#sha256=f4ce312cacb4c8c08246e23f718497d693f261a8c1826e0ceb19d3f42ac42612
 overrides==7.7.0
